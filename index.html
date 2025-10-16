@@ -1,0 +1,206 @@
+<html><head>
+<meta charset="utf-8"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #b8d8f9;
+        --secondary-color: #f0f4f8;
+        --text-primary: #1e293b;
+        --text-secondary: #64748b;
+        --background-color: #ffffff;
+      }
+      body {
+        font-family: 'Roboto', sans-serif;
+      }
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+    </style>
+<title>Student Attendance Tracking</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-[var(--background-color)] text-[var(--text-primary)]">
+<div class="flex h-screen flex-col">
+<header class="sticky top-0 z-10 flex items-center justify-between border-b border-slate-200 bg-white px-4 py-3">
+<button class="flex items-center justify-center">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-xl font-semibold">Attendance Tracking</h1>
+<div class="w-6"></div>
+</header>
+<main class="flex-1 overflow-y-auto bg-slate-50 p-4">
+<div class="space-y-6">
+<div>
+<label class="text-sm font-medium text-[var(--text-secondary)]" for="class-select">CLASS</label>
+<div class="relative mt-1">
+<select class="form-select w-full appearance-none rounded-lg border-slate-300 bg-white py-3 pl-4 pr-10 text-base leading-6 focus:border-[var(--primary-color)] focus:outline-none focus:ring focus:ring-[var(--primary-color)] focus:ring-opacity-50" id="class-select">
+<option>Grade 5 - Section A</option>
+<option>Grade 6 - Section B</option>
+<option>Grade 7 - Section C</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-[var(--text-secondary)]">
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</div>
+</div>
+<div>
+<label class="text-sm font-medium text-[var(--text-secondary)]">DATE</label>
+<div class="mt-2 rounded-lg border border-slate-200 bg-white p-4">
+<div class="flex items-center justify-between">
+<button class="rounded-full p-2 hover:bg-slate-100">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<p class="text-base font-semibold">October 2024</p>
+<button class="rounded-full p-2 hover:bg-slate-100">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+<div class="mt-4 grid grid-cols-7 text-center text-sm">
+<div class="font-medium text-[var(--text-secondary)]">S</div>
+<div class="font-medium text-[var(--text-secondary)]">M</div>
+<div class="font-medium text-[var(--text-secondary)]">T</div>
+<div class="font-medium text-[var(--text-secondary)]">W</div>
+<div class="font-medium text-[var(--text-secondary)]">T</div>
+<div class="font-medium text-[var(--text-secondary)]">F</div>
+<div class="font-medium text-[var(--text-secondary)]">S</div>
+<div class="col-start-3 mt-2 py-2">1</div>
+<div class="mt-2 py-2">2</div>
+<div class="mt-2 py-2">3</div>
+<div class="mt-2 py-2">4</div>
+<div class="mt-2 cursor-pointer rounded-full bg-[var(--primary-color)] py-2 font-semibold text-white">5</div>
+<div class="mt-2 py-2">6</div>
+<div class="mt-2 py-2">7</div>
+<div class="mt-2 py-2">8</div>
+<div class="mt-2 py-2">9</div>
+<div class="mt-2 py-2">10</div>
+<div class="mt-2 py-2">11</div>
+<div class="mt-2 py-2">12</div>
+<div class="mt-2 py-2">13</div>
+<div class="mt-2 py-2">14</div>
+<div class="mt-2 py-2">15</div>
+<div class="mt-2 py-2">16</div>
+<div class="mt-2 py-2">17</div>
+<div class="mt-2 py-2">18</div>
+<div class="mt-2 py-2">19</div>
+<div class="mt-2 py-2">20</div>
+<div class="mt-2 py-2">21</div>
+<div class="mt-2 py-2">22</div>
+<div class="mt-2 py-2">23</div>
+<div class="mt-2 py-2">24</div>
+<div class="mt-2 py-2">25</div>
+<div class="mt-2 py-2">26</div>
+<div class="mt-2 py-2">27</div>
+<div class="mt-2 py-2">28</div>
+<div class="mt-2 py-2">29</div>
+<div class="mt-2 py-2">30</div>
+<div class="mt-2 py-2">31</div>
+</div>
+</div>
+</div>
+<div>
+<div class="mb-2 flex items-center justify-between">
+<h2 class="text-sm font-medium uppercase text-[var(--text-secondary)]">Students (25)</h2>
+<div class="flex gap-4 text-xs font-medium">
+<span class="text-green-600">Present: 22</span>
+<span class="text-red-600">Absent: 2</span>
+<span class="text-amber-600">Late: 1</span>
+</div>
+</div>
+<div class="space-y-2 rounded-lg bg-white p-2">
+<div class="flex items-center justify-between rounded-lg p-2 hover:bg-slate-50">
+<div class="flex items-center gap-4">
+<img alt="Ethan Harper" class="h-12 w-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLbzSR292K14CtDLaW9Qq9HTDVl8EYY1ACkC5WswnzuT204WpkL90DYb07HhvGiwKbSxh8FIA0VjzvrbplKjEcW6IHFgpj2ZO98YqNtZJex-ZqjoCwqVidsb77JXQffsL35v2OQt0QdwD00m_Y_paZp9zQkJJYy9NKUVHlw35BNbhUdM822xtnyezeajlcezDbOfHSInFrdNmB907MzM3E22UAwyWBCq_ue38fyuFquiOxYXz1W0sJPyfHXYAW-pWe9RWXaPWpkls"/>
+<div>
+<p class="font-medium text-[var(--text-primary)]">Ethan Harper</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="rounded-full bg-green-100 px-3 py-1 text-xs font-medium text-green-800">Present</button>
+</div>
+</div>
+<div class="flex items-center justify-between rounded-lg p-2 hover:bg-slate-50">
+<div class="flex items-center gap-4">
+<img alt="Olivia Bennett" class="h-12 w-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDFO_LDIan785BVZxHMgs6mJxwW4IUBlVRo7aNd0OwTgQoDRuc5-iK4LnKn3Zj23e0clszlxOR81UnHd8Dpwbw5lNjVl6reAX6wmLwD40q-eQ0k-W2gCPiBv4gq7kP2T6ooSbAffZmksSY-52SJ-r2jj2ZvlDhGZ5fRwyCdnzPZ3AAYH9o_MG-pc__CM0PuYczcUbapwCngztHpJxKwjU_tuwZmXF5N3KzNSFg9VlBUJTFp2s0lvcPtb6y_sPGXs8O9J0aUi0W5_Y"/>
+<div>
+<p class="font-medium text-[var(--text-primary)]">Olivia Bennett</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="rounded-full bg-red-100 px-3 py-1 text-xs font-medium text-red-800">Absent</button>
+</div>
+</div>
+<div class="flex items-center justify-between rounded-lg p-2 hover:bg-slate-50">
+<div class="flex items-center gap-4">
+<img alt="Noah Carter" class="h-12 w-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASAVkHfztiepaYVvm2gvnM7RbooXQqt_2GzoLbRTcXfcbOVJOyjMMtF6ji1Cfiil1o-EBi5DJLyBvBpMYrw-wnzS9D6DUyQCXrZyk-MRFCHWxSZDz2imW4pbZdZh6KLxcJB3hvUv355Zfugp2Njb2ab1taSBDpqfkfU79g7ygyN0LpAg_h-vWGDpj4bZhUU5f1M-xYCg8pnhEk7HSq0IPzIlVWbg2lsumtFZNG0br-cos0LveZMpDtsjRB3JoSIcC-3jTWMc9Si8M"/>
+<div>
+<p class="font-medium text-[var(--text-primary)]">Noah Carter</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="rounded-full bg-green-100 px-3 py-1 text-xs font-medium text-green-800">Present</button>
+</div>
+</div>
+<div class="flex items-center justify-between rounded-lg p-2 hover:bg-slate-50">
+<div class="flex items-center gap-4">
+<img alt="Sophia Evans" class="h-12 w-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_r1JEjdSXxVKP4MOsgpkV1k_G9DoR0266scOSD_7Urn7niwmnsD0UIVcLs5_vcANkzkA_YOc1U1OmqV2uXE2TxW4D1jujo5ozQqTWcaSIQTe0scSjsZjUW-umyVH5nQVmNR01soOBtOhlP9B01dsD-xC1687DFR-AVnCMKZsCgcGPebgu9wbdonItjIYDOKEp1h6xbIMFxFBa0NBQHpQoeC1LQPaNT82z7E_erDBEQNT8PbDUo2mDR9xuybIZz_V_reKwcepwIDE"/>
+<div>
+<p class="font-medium text-[var(--text-primary)]">Sophia Evans</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="rounded-full bg-amber-100 px-3 py-1 text-xs font-medium text-amber-800">Late</button>
+</div>
+</div>
+<div class="flex items-center justify-between rounded-lg p-2 hover:bg-slate-50">
+<div class="flex items-center gap-4">
+<img alt="Liam Foster" class="h-12 w-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqrk9AonjMMne2lZe4j0TZhcTiELow76_Mc8DpPf9i8dgylOipCvZwGHUbGr_hIP1SH2oKvo5bh-xB0RmhVdhFs8Q_7sPbOnlBwUmE0TtnkHsPs38tHMxlDnoWOmIragnVbX7UnBI_3YHVGBTcAeJ-CQVcv5xDEPoHNPqK9oNscgHG9loiOhyxv05umZVWNlydz_kGm31v4ycB_2yA8dhrQK2GbOskcIuDRKYJx_MCvHP4kj-B_4WxO0ik0OV3hS3aQoca5jz1qdw"/>
+<div>
+<p class="font-medium text-[var(--text-primary)]">Liam Foster</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="rounded-full bg-green-100 px-3 py-1 text-xs font-medium text-green-800">Present</button>
+</div>
+</div>
+</div>
+<div class="mt-4 flex justify-center">
+<button class="text-sm font-medium text-[var(--primary-color)] hover:underline">View All Students</button>
+</div>
+</div>
+</div>
+</main>
+<footer class="sticky bottom-0 z-10 border-t border-slate-200 bg-white">
+<nav class="flex justify-around px-2 py-1">
+<a class="flex flex-col items-center justify-center gap-1 rounded-lg p-2 text-[var(--text-secondary)] transition-colors hover:bg-slate-100" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 rounded-lg p-2 text-[var(--text-secondary)] transition-colors hover:bg-slate-100" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="text-xs">Enrollment</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 rounded-lg bg-[var(--primary-color)] bg-opacity-20 p-2 text-[var(--primary-color)] transition-colors" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">description</span>
+<span class="text-xs font-semibold">Reports</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 rounded-lg p-2 text-[var(--text-secondary)] transition-colors hover:bg-slate-100" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="text-xs">Analysis</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 rounded-lg p-2 text-[var(--text-secondary)] transition-colors hover:bg-slate-100" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-xs">Settings</span>
+</a>
+</nav>
+</footer>
+</div>
+
+</body></html>
